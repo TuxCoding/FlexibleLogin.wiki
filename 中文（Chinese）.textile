@@ -1,3 +1,4 @@
+```hocon
 @# 注：本汉化文本依赖于FlexibleLogin 0.17@
 @# 本汉化文件由Tollainmear提供@
 @# When an account already exists, and therefore cannot be created.@
@@ -289,3 +290,4 @@ unregisteredKick {
     color="dark_green"
     text="您无法连接服务器，请到网页注册。"
 }
+```
