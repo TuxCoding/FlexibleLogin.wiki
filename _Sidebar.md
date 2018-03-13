@@ -7,3 +7,5 @@
 * [[German]]
 * [[Spanish]]
 * [[Italian]]
+* [[中文（Chinese）]]
+
