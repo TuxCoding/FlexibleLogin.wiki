@@ -1,3 +1,10 @@
+FlexibleLogin version: 0.1
+
+Contributor(s): AleksandrAlpatskov
+
+***
+
+```HOCON
 # Wenn ein Konto bereits existiert und daher nicht erstellt werden kann.
 accountAlreadyExists {
     color="dunkel_rot"
@@ -287,3 +294,4 @@ unregisteredKick {
     color="dark_green"
     text="Sie können keine Verbindung herstellen, da Sie sich auf der Website registrieren müssen."
 }
+```
