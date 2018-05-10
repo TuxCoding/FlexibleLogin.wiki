@@ -1,6 +1,6 @@
-FlexibleLogin version: 0.1
+FlexibleLogin version: 0.17
 
-Contributor(s): AleksandrAlpatskov
+Mitwirkende(r): AleksandrAlpatskov
 
 ***
 
