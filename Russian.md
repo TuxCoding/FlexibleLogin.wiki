@@ -6,17 +6,17 @@ Contributor(s): SanyaFox
 
 ***
 ```HOCON
-# When an account already exists, and therefore cannot be created.
+# Когда учетная запись существует и поэтому не может быть создана.
 accountAlreadyExists {
     color="dark_red"
     text="Аккаунт уже существует"
 }
-# When the player successfully created his/her account.
+# Когда игрок успешно создал свою учетную запись.
 accountCreated {
     color="dark_green"
     text="Аккаунт создан"
 }
-# When an account was successfully deleted
+# Когда учетная запись была успешно удалена
 accountDelete {
     arguments {
         account {
@@ -45,37 +45,37 @@ accountDelete {
         openArg="{"
     }
 }
-# When a player's account does not exist.
+# Когда учетная запись игрока не существует.
 accountNotFound {
     color="dark_red"
     text="Аккаунт не найден"
 }
-# When the account does not exist on the account database.
+# Когда учетная запись не существует в базе данных учетной записи.
 accountNotLoaded {
     color="dark_green"
     text="Ваша учетная запись не может быть загружена."
 }
-# If the player is logged in, it is then pointless to use the forgot password command
+# Если игрок вошел в систему, тогда бессмысленно использовать команду забытого пароля
 alreadyLoggedIn {
     color="dark_red"
     text="Вы уже вошли в!"
 }
-# Another player with the same name tried to join the server while that player is still online
+# Другой игрок с тем же именем пытался присоединиться к серверу, пока тот игрок все еще находится в сети
 alreadyOnline {
     color="dark_green"
     text="Вы уже зарегистрированы?"
 }
-# Message if the player changed his account password successfully
+# Сообщение, если игрок успешно сменил пароль своего аккаунта
 changePassword {
     color="dark_green"
     text="Вы успешно изменили пароль"
 }
-# If email recovery is not enabled
+# Если восстановление электронной почты не включено
 emailNotEnabled {
     color="dark_green"
     text="Восстановление электронной почты не включено."
 }
-# When the player successfully used the set email command and set his/her email.
+# Когда игрок успешно использовал заданную команду электронной почты и установил свой электронный адрес.
 emailSet {
     color="dark_green"
     text="Ваш адрес электронной почты был установлен."
@@ -85,22 +85,22 @@ errorExecutingCommand {
     color="dark_red"
     text="Ошибка при выполнении команды, см. Консоль."
 }
-# Force register failed because the player is online
+# Не удалось выполнить команду, игрок находится в сети
 forceRegisterOnline {
     color="dark_green"
-    text="Не удается заставить проигрыватель. Этот игрок онлайн"
+    text="Не удается выполнить команду, игрок находится в сети"
 }
-# Successfull force registered an account
+# Успешно зарегистрирована учетную запись
 forceRegisterSuccess {
     color="dark_green"
     text="Успех форсированного регистра"
 }
-# When a player enters an incorrect password.
+# Когда игрок вводит неверный пароль.
 incorrectPassword {
     color="dark_red"
-    text="Incorrect password"
+    text="Неверный пароль"
 }
-# Kick message if the case sensitive compare between the already registered and the joining player failed
+# Сообщение об отказе, если сальдо, зависящее от регистра, и присоединившегося игрока
 invalidCase {
     arguments {
         username {
@@ -129,17 +129,17 @@ invalidCase {
         openArg="{"
     }
 }
-# When a player joined with a non Mojang valid username
+# Когда игрок присоединился к действительному имени пользователя не Mojang
 invalidUsername {
     color="dark_red"
     text="Недопустимое имя пользователя - выберите символы a-z, A-Z, 0-9 и длину от 2 до 16"
 }
-# When the player is auto logged in by using the same ip as the last login
+# Когда игрок автоматически регистрируется, используя тот же ip, что и последний логин
 ipAutoLogin {
     color="dark_green"
     text="Автоматический вход в систему"
 }
-# When a secret-key is created (header).
+# Когда создается секретный ключ (заголовок).
 keyGenerated {
     arguments {
         code {
@@ -165,7 +165,7 @@ keyGenerated {
         openArg="{"
     }
 }
-# Kick message if the case sensitive compare between the already registered and the joining player failed
+# Сообщение об отказе, если сальдо, зависящее от регистра, и присоединившегося игрока
 lastOnline {
     arguments {
         time {
@@ -200,97 +200,97 @@ lastOnline {
         openArg="{"
     }
 }
-# When a player successfully logs in.
+# Когда игрок успешно войдет в систему.
 loggedIn {
     color="dark_green"
     text="Вы авторизовались!"
 }
-# Whe the player successfully logs out of his/her account.
+# Когда игрок успешно выйдет из своей учетной записи.
 loggedOut {
     color="dark_green"
     text="Вы вышли."
 }
-# When the recovery email was sent!
+# Когда был отправлен адрес электронной почты для восстановления!
 mailSent {
     color="dark_green"
     text="Письмо отправлено"
 }
-# User reached max attempts
+# Пользователь достиг максимальных попыток
 maxAttempts {
     color="dark_red"
     text="Вы ввели слишком много раз неправильный пароль"
 }
-# User reached the max ip registrations
+# Пользователь достиг максимальной регистрации ip-адресов
 maxIpReg {
     color="dark_red"
     text="Вы достигли максимального количества регистраций для этого ip-адреса"
 }
-# When the player enters an email that does not exist.
+# Когда игрок вводит письмо, которое не существует.
 notEmail {
     color="dark_red"
     text="Вы ввели неверный адрес электронной почты!"
 }
-# When the player is not logged in of his/her account.
+# Когда игрок не войдет в свой аккаунт.
 notLoggedIn {
     color="dark_red"
     text="Не авторизирован. Тип /login для входа в систему"
 }
-# When the player is not logged in of his/her account.
+# Когда игрок не войдет в свой аккаунт.
 notRegistered {
     color="dark_red"
     text="Не зарегистрирован. Введите /register для регистрации"
 }
-# Admin reloaded the plugin
+# Admin перезагрузите плагин
 onReload {
     color="dark_green"
-    text="Успешный перезагруженный плагин"
+    text="Успешно перезагружен плагин"
 }
-# When a non-player (i.e. Console, Command Block) tries to do a player only action.
+# Когда не-игрок (т. Е. Консоль, командный блок) пытается сделать действие только для игрока.
 playersOnly {
     color="dark_red"
     text="Только игроки могут это сделать!"
 }
-# When the user tries to execute a protected command if command only protection is enabled
+# Когда пользователь пытается выполнить защищенную команду, если включена только защита по команде
 protectedCommand {
     color="dark_red"
     text="Эта команда защищена. Пожалуйста, войдите"
 }
-# When a player registered using TOTP and the code can be scanned by clicking on it
+# Когда игрок, зарегистрированный с помощью TOTP и кода, может быть отсканирован, нажав на него
 scanQr {
     color=yellow
     text="Нажмите здесь, чтобы отсканировать QR-код"
 }
-# Kick message if the player doesn't logged during the configured time out seconds
+# Отправлять сообщение, если игрок не выполнил регистрацию в течение настроенных тайм-аутов секунд
 timeoutReason {
     color="dark_red"
     text="Таймаут входа"
 }
-# Message if the player has to register with a longer password
+# Сообщение, если игроку необходимо зарегистрировать более длинный пароль
 tooShortPassword {
     color="dark_green"
     text="Ваш пароль слишком короткий"
 }
-# When totp is not enabled.
+# Когда totp не включен.
 totpNotEnabled {
     color="dark_red"
     text="Totp не включен. Вам нужно ввести два пароля."
 }
-# When the player did not or forgot to submit an email address used to recover a password.
+# Когда игрок не забыл или не отправил адрес электронной почты, используемый для восстановления пароля.
 uncommittedEmailAddress {
     color="dark_red"
     text="Вы не представили адрес электронной почты!"
 }
-# When the two passwords typed do not match each other.
+# Когда два введенных пароля не совпадают друг с другом.
 unequalPasswords {
     color="dark_red"
-    text="Пароли не равны."
+    text="Пароли введены не правильно."
 }
-# When the unregister process failed.
+# Когда процесс регистрации отменен.
 unregisterFailed {
     color="dark_red"
     text="Ваш запрос не является ни именем игрока, ни uuid."
 }
-# If unregistered player shouldn't join the server
+# Если незарегистрированный игрок не должен присоединиться к серверу
 unregisteredKick {
     color="dark_green"
     text="Вы не можете подключиться, потому что вам нужно зарегистрироваться на веб-сайте."
