@@ -5,7 +5,7 @@ Contributor(s): SanyaFox
 
 
 ***
-
+```HOCON
 `# When an account already exists, and therefore cannot be created.
 accountAlreadyExists {
     color="dark_red"
