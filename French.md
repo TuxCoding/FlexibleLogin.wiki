@@ -1,3 +1,9 @@
+FlexibleLogin version: 0.17
+
+Contributor(s): laboriens
+***
+
+```HOCON
 # When an account already exists, and therefore cannot be created.
 accountAlreadyExists {
     color="dark_red"
@@ -287,3 +293,4 @@ unregisteredKick {
     color="dark_green"
     text="Vous ne pouvez pas vous connecter car vous devez vous inscrire sur le site."
 }
+```
