@@ -1,7 +1,7 @@
 Versión: 0.17.4
 Contribuidor: Ant4rez
 ***
-> # Cuando una cuenta ya existe, y por lo tanto no se puede crear.
+```# Cuando una cuenta ya existe, y por lo tanto no se puede crear.
 accountAlreadyExists {
     color="dark_red"
     text="Esa cuenta ya existe"
